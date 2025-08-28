@@ -4,28 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Image Generator</title>
+    <meta name="description" content="Generate moving images of street dogs from your detailed prompts.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #e5e7eb;
-        }
-        .container {
-            max-width: 768px;
-            margin: auto;
-            padding: 2rem;
-            background-color: white;
-            border-radius: 1.5rem;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-        }
-        #loading-message {
-            display: none;
-        }
-    </style>
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body class="p-4 flex items-center justify-center min-h-screen">
-    <div class="container text-center">
+<body class="page-wrap" style="font-family: 'Inter', sans-serif;">
+    <header class="bg-white shadow">
+        <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-semibold text-gray-800">AI Image Generator</a>
+            <nav class="space-x-6">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="mx-auto max-w-2xl px-4 py-10">
+    <div class="container text-center card p-8">
         <h1 class="text-3xl md:text-4xl font-semibold mb-6 text-gray-800">Generate Images of Street Dogs</h1>
         <p class="text-gray-600 mb-6">Enter a detailed description to create a custom image. Your original prompt is pre-filled below.</p>
 
@@ -37,7 +35,7 @@
             Generate Image
         </button>
 
-        <div id="loading-message" class="mt-8">
+        <div id="loading-message" class="mt-8" style="display: none;">
             <div class="flex items-center justify-center space-x-2">
                 <div class="w-4 h-4 rounded-full animate-pulse bg-blue-500"></div>
                 <div class="w-4 h-4 rounded-full animate-pulse bg-blue-500" style="animation-delay: 0.2s;"></div>
@@ -53,6 +51,17 @@
         <div id="error-message" class="mt-4 text-red-600 font-medium"></div>
 
     </div>
+    </main>
+
+    <footer class="bg-white border-t mt-16">
+        <div class="mx-auto max-w-6xl px-4 py-6 flex items-center justify-between text-sm text-gray-500">
+            <p>© <span id="year"></span> AI Image Generator</p>
+            <div class="space-x-4">
+                <a href="privacy.html" class="hover:text-gray-700">Privacy</a>
+                <a href="terms.html" class="hover:text-gray-700">Terms</a>
+            </div>
+        </div>
+    </footer>
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
@@ -141,6 +150,7 @@
                     generateButton.disabled = false;
                 }
             }
+            document.getElementById('year').textContent = new Date().getFullYear();
         });
     </script>
 </body>

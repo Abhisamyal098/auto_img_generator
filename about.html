@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About • AI Image Generator</title>
+    <meta name="description" content="Learn about the AI Image Generator project and its purpose.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-wrap" style="font-family: 'Inter', sans-serif;">
+    <header class="bg-white shadow">
+        <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-semibold text-gray-800">AI Image Generator</a>
+            <nav class="space-x-6">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="mx-auto max-w-3xl px-4 py-10 prose">
+        <h1>About</h1>
+        <p>This project lets you generate images of street dogs using cutting-edge AI image models. It is designed to be simple, accessible, and focused on empathy—highlighting the stories of animals that are often overlooked.</p>
+        <h2>How it works</h2>
+        <p>Enter a detailed description on the home page. The app calls a hosted model endpoint and renders the resulting image inline. You can save outputs manually to build your own gallery, or wire a backend later.</p>
+        <h2>Roadmap</h2>
+        <ul>
+            <li>Save generated images to a gallery view</li>
+            <li>Share images to social platforms</li>
+            <li>Basic moderation and safety filters</li>
+        </ul>
+    </main>
+
+    <footer class="bg-white border-t mt-16">
+        <div class="mx-auto max-w-6xl px-4 py-6 flex items-center justify-between text-sm text-gray-500">
+            <p>© <span id="year"></span> AI Image Generator</p>
+            <div class="space-x-4">
+                <a href="privacy.html" class="hover:text-gray-700">Privacy</a>
+                <a href="terms.html" class="hover:text-gray-700">Terms</a>
+            </div>
+        </div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
