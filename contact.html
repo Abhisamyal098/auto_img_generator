@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact • AI Image Generator</title>
+    <meta name="description" content="Contact the AI Image Generator team for questions or feedback.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-wrap" style="font-family: 'Inter', sans-serif;">
+    <header class="bg-white shadow">
+        <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-semibold text-gray-800">AI Image Generator</a>
+            <nav class="space-x-6">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="mx-auto max-w-xl px-4 py-10">
+        <h1 class="text-3xl md:text-4xl font-semibold mb-6 text-gray-800">Contact</h1>
+        <p class="text-gray-600 mb-8">Have a question or suggestion? Send a message below.</p>
+
+        <form class="space-y-4 card p-6">
+            <div>
+                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                <input id="name" type="text" class="w-full rounded-lg border-gray-300 focus:border-blue-500 focus:ring-blue-500" placeholder="Your name">
+            </div>
+            <div>
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                <input id="email" type="email" class="w-full rounded-lg border-gray-300 focus:border-blue-500 focus:ring-blue-500" placeholder="you@example.com">
+            </div>
+            <div>
+                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                <textarea id="message" rows="5" class="w-full rounded-lg border-gray-300 focus:border-blue-500 focus:ring-blue-500" placeholder="How can we help?"></textarea>
+            </div>
+            <div class="flex items-center justify-between">
+                <button type="submit" class="px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700">Send</button>
+                <span class="text-sm text-gray-500">This demo form is not wired to a backend.</span>
+            </div>
+        </form>
+    </main>
+
+    <footer class="bg-white border-t mt-16">
+        <div class="mx-auto max-w-6xl px-4 py-6 flex items-center justify-between text-sm text-gray-500">
+            <p>© <span id="year"></span> AI Image Generator</p>
+            <div class="space-x-4">
+                <a href="privacy.html" class="hover:text-gray-700">Privacy</a>
+                <a href="terms.html" class="hover:text-gray-700">Terms</a>
+            </div>
+        </div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

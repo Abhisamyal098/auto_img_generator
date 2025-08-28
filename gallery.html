@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery • AI Image Generator</title>
+    <meta name="description" content="Browse a responsive gallery of generated images of street dogs.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-wrap" style="font-family: 'Inter', sans-serif;">
+    <header class="bg-white shadow">
+        <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-semibold text-gray-800">AI Image Generator</a>
+            <nav class="space-x-6">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-4 py-10">
+        <h1 class="text-3xl md:text-4xl font-semibold mb-6 text-gray-800">Gallery</h1>
+        <p class="text-gray-600 mb-8">A responsive grid showcasing recently generated images. Replace placeholders as you save outputs.</p>
+
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?q=80&w=800&auto=format&fit=crop" alt="Dog 1" class="w-full h-64 object-cover rounded-xl card">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=800&auto=format&fit=crop" alt="Dog 2" class="w-full h-64 object-cover rounded-xl card">
+            <img src="https://images.unsplash.com/photo-1546443046-ed1ce6ffd07b?q=80&w=800&auto=format&fit=crop" alt="Dog 3" class="w-full h-64 object-cover rounded-xl card">
+            <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?q=80&w=800&auto=format&fit=crop" alt="Dog 4" class="w-full h-64 object-cover rounded-xl card">
+            <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?q=80&w=800&auto=format&fit=crop" alt="Dog 5" class="w-full h-64 object-cover rounded-xl card">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=800&auto=format&fit=crop" alt="Dog 6" class="w-full h-64 object-cover rounded-xl card">
+        </div>
+    </main>
+
+    <footer class="bg-white border-t mt-16">
+        <div class="mx-auto max-w-6xl px-4 py-6 flex items-center justify-between text-sm text-gray-500">
+            <p>© <span id="year"></span> AI Image Generator</p>
+            <div class="space-x-4">
+                <a href="privacy.html" class="hover:text-gray-700">Privacy</a>
+                <a href="terms.html" class="hover:text-gray-700">Terms</a>
+            </div>
+        </div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

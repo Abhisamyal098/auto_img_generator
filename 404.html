@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found • AI Image Generator</title>
+    <meta name="description" content="The page you were looking for could not be found.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-wrap" style="font-family: 'Inter', sans-serif;">
+    <header class="bg-white shadow">
+        <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-semibold text-gray-800">AI Image Generator</a>
+            <nav class="space-x-6">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="gallery.html" class="nav-link">Gallery</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="mx-auto max-w-3xl px-4 py-24 text-center">
+        <h1 class="text-6xl font-extrabold text-gray-900">404</h1>
+        <p class="mt-4 text-gray-600">Sorry, we couldn’t find that page.</p>
+        <a href="index.html" class="inline-block mt-8 px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700">Go back home</a>
+    </main>
+
+    <footer class="bg-white border-t mt-16">
+        <div class="mx-auto max-w-6xl px-4 py-6 flex items-center justify-between text-sm text-gray-500">
+            <p>© <span id="year"></span> AI Image Generator</p>
+            <div class="space-x-4">
+                <a href="privacy.html" class="hover:text-gray-700">Privacy</a>
+                <a href="terms.html" class="hover:text-gray-700">Terms</a>
+            </div>
+        </div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
